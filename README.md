@@ -113,7 +113,6 @@ My experience combines hands-on engineering with technical leadership.
 
 ## 🔭 Currently Exploring & Building
 
-- **Unified API Infrastructure:** Building an orchestration platform that simplifies integrations across payments, identity verification, and messaging.
 - **Scalable Backend Systems:** Exploring modular architectures, distributed systems, and reliable service communication.
 - **Developer Infrastructure:** Building tools that improve developer experience and simplify complex integrations.
 - **AI-powered Applications:** Exploring practical applications of artificial intelligence in software products.
