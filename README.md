@@ -4,7 +4,7 @@
 
 # Olajide Olatunji
 
-### Senior Full-Stack Engineer | Former CTO | Head of Engineering
+### Senior Full-Stack Engineer | CTO | Head of Engineering
 
 **I design and build scalable web products, fintech platforms, and robust backend systems.**
 
