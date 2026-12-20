@@ -2,13 +2,13 @@
 
 ![Olajide Olatunji - Technology Banner](./assets/github-banner.png)
 
-# Olajide Olatunji 👋
+# Olajide Olatunji
 
 ### Senior Full-Stack Engineer | Former CTO | Head of Engineering
 
 **I design and build scalable web products, fintech platforms, and robust backend systems.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-olajideolatunji.com-7B61FF?style=for-the-badge&logo=vercel&logoColor=white)](https://olajideolatunji.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-7B61FF?style=for-the-badge&logo=vercel&logoColor=white)](https://olajideolatunji.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/olajide-olatunji-7a4ab3142)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devOjidex)
 
@@ -18,28 +18,28 @@
 
 ## 🚀 About Me
 
-I'm a Senior Full-Stack Software Engineer with **9 years of experience** building and delivering software products, particularly across fintech, payments, business automation, and web technologies.
+I'm a Senior Full-Stack Software Engineer with **9+ years of experience** designing, developing, and delivering software products across fintech, payment infrastructure, business automation, and web technologies.
 
-I've progressed from a full-stack engineer to CTO and Head of Engineering, combining hands-on software development with technical leadership, architecture, and product delivery.
+I've progressed from a full-stack engineer to CTO and Head of Engineering, combining hands-on software development with technical leadership, system architecture, and product delivery.
 
 My experience covers the entire software development lifecycle, from database design and backend architecture to frontend development, third-party integrations, deployment, and engineering team leadership.
 
 - 💻 Building scalable web applications and backend systems.
-- 💳 Experienced in fintech, payment infrastructure, ledgers, and reconciliation.
-- 🔌 Designing and integrating RESTful APIs and third-party services.
+- 💳 Experienced in fintech, payment infrastructure, and financial integrations.
+- 🔌 Designing RESTful APIs and integrating third-party services.
 - 🏗️ Passionate about system architecture, security, and engineering best practices.
 - 👨‍💻 Experienced in leading engineering teams and mentoring developers.
 - 🌍 Interested in building technology products with global impact.
 
 ## 📊 Engineering Highlights
 
-| Achievement | Experience |
-|---|---|
-| Software Engineering | 9 years |
-| Transactions Processed | 200M+ |
-| Payment & Banking Integrations | 20+ |
-| Products & Projects | 24+ |
-| Engineering Leadership | CTO & Head of Engineering |
+| Area | Achievement |
+|---|---:|
+| Software Engineering Experience | 9+ years |
+| Transaction Volume | ₦200M+ |
+| Platform Users | 240+ |
+| Third-Party Integrations | 20+ |
+| Projects Delivered | 12+ |
 
 ## 🛠️ Technologies & Tools
 
@@ -63,19 +63,19 @@ My experience covers the entire software development lifecycle, from database de
 **Databases & Caching**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 **Architecture, Security & Integrations**
 
-`REST APIs` `OAuth 2.0` `JWT` `Webhooks` `Idempotency` `Double-entry Ledgers` `Reconciliation` `Payment Processing` `System Design`
+`REST APIs` `OAuth 2.0` `JWT` `Webhooks` `System Design` `API Security` `Payment Processing` `Transaction Management`
 
 **Tools & Platforms**
 
-`Git` `GitHub` `Postman` `Azure` `AWS` `Heroku` `DigitalOcean`
+`Git` `GitHub` `Postman` `AWS` `Heroku` `DigitalOcean` `Docker`
 
-## 💳 Fintech & Payment Integrations
+## 💳 Fintech & Third-Party Integrations
 
 Experienced integrating payment, banking, remittance, identity verification, and messaging providers.
 
@@ -85,55 +85,38 @@ Experienced integrating payment, banking, remittance, identity verification, and
 - **Identity & KYC:** Veriff, Dojah.
 - **Messaging:** SendGrid.
 
-## 💼 Selected Projects
+## 💼 Selected Engineering Work
 
-### HitchPay
-Fintech platform focused on merchant payments, business accounts, transaction processing, and payment infrastructure.
+### Fintech & Payment Infrastructure
 
-- Merchant APIs and OAuth 2.0 authentication.
-- Payment and banking integrations.
-- Double-entry transaction ledger.
-- Automated reconciliation and webhook infrastructure.
+Designed and contributed to platforms supporting business accounts, merchant onboarding, payment collections, transfers, transaction histories, settlements, and reporting.
 
-### 1app
-Fintech super-app combining bill payments, wallets, transfers, cryptocurrency, and remittance services.
+### API Development & System Architecture
 
-- Built and evolved the platform from full-stack engineer to CTO.
-- Developed customer portals and backend services.
-- Led engineering teams across frontend, backend, mobile, DevOps, and security.
-- Contributed to a platform serving 200,000+ customers.
+Designed RESTful APIs, integrated external service providers, implemented authentication workflows, and developed maintainable backend services.
 
-### JBridge
-A talent and recruitment platform helping students and graduates present verified academic credentials to employers.
+### Business & Enterprise Applications
 
-### Lyrnote
-An educational product that transforms notes into interactive learning experiences.
-
-### Lizzypia Apparels
-Fashion e-commerce and academy platform featuring online shopping, bespoke orders, Paystack checkout, and training courses.
-
-**Explore more projects and case studies:** [olajideolatunji.com](https://olajideolatunji.com/)
+Built web applications, administrative dashboards, management systems, and business automation solutions.
 
 ## 👨‍💻 Engineering Leadership
 
-Throughout my career, I've combined hands-on engineering with technical leadership.
-
-My experience includes:
+My experience combines hands-on engineering with technical leadership.
 
 - Technical strategy and software architecture.
 - Engineering team leadership and mentoring.
 - Recruitment, code reviews, and development coordination.
 - Backend and frontend engineering.
 - API design and third-party integrations.
-- Database architecture and production migrations.
+- Database architecture and production deployments.
 - Product development and technical delivery.
 
 ## 🔭 Currently Exploring & Building
 
-- Unified API infrastructure and orchestration.
-- Scalable backend architecture and distributed systems.
-- Secure API integrations and developer infrastructure.
-- AI-powered applications and practical technology solutions.
+- **Unified API Infrastructure:** Building an orchestration platform that simplifies integrations across payments, identity verification, and messaging.
+- **Scalable Backend Systems:** Exploring modular architectures, distributed systems, and reliable service communication.
+- **Developer Infrastructure:** Building tools that improve developer experience and simplify complex integrations.
+- **AI-powered Applications:** Exploring practical applications of artificial intelligence in software products.
 
 ## 📈 GitHub Statistics
 
