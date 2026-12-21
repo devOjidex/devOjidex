@@ -39,7 +39,7 @@ My experience covers the entire software development lifecycle, from database de
 | Transaction Volume | ₦200M+ |
 | Platform Users | 240+ |
 | Third-Party Integrations | 20+ |
-| Projects Delivered | 12+ |
+| Projects Delivered | 52+ |
 
 ## 🛠️ Technologies & Tools
 
